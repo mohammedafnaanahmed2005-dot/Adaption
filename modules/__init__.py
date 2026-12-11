@@ -1,0 +1,1 @@
+"""IndicMind AI core modules."""
